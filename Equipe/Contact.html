@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Nous joindre</title>
+		<meta name="description" content="Découvrez où se déroulent nos compétitions de natation.">
+		<link rel="stylesheet" href="../css/normalize.css" />
+		<link rel="stylesheet" href="../css/style.css" />
+	</head>
+	<body>
+		
+		<header class="conteneur">
+			<a href="../index.html">
+				<img src="../img/LesDauphins.png" alt="Les Dauphins Club de Natation - Accueil">
+			</a>
+			<nav>
+				<ul>
+					<li><a href="../index.html">Accueil</a></li>
+					<li><a href="Noscompetitions.html">Nos compétitions</a></li>
+					<li><a href="../index.html#services">Services</a></li>
+					<li><a href="Contact.html">Nous joindre</a></li>
+				</ul>
+			</nav>
+		</header>
+
+			<section class="carte">
+				<h1>Joignez-vous à notre équipe!</h1>
+				<p>Vous souhaitez améliorer votre technique de nage, repousser vos limites et faire partie d'une équipe motivée et passionnée? Notre club de natation vous offre un environnement stimulant et bienveillant où vous pourrez développer vos compétences, relever de nouveaux défis et atteindre vos objectifs sportifs. Profitez d'un accompagnement personnalisé et partagez votre passion pour la natation avec une équipe qui vous encourage à vous dépasser.</p>
+				<form action="confirmation.html" method="get">
+					<p>
+						<label for="nom">Nom</label>
+						<input id="nom" name="nom" type="text" required>
+					</p>
+					<p>
+						<label for="courriel">Adresse courriel</label>
+						<input id="courriel" name="courriel" type="email" required>
+					</p>
+					<p>
+						<label for="Telephone">Telephone</label>
+						<input id="Telephone" name="Telephone" type="text" required>
+					</p>
+					<p>
+						<label for="Clubnatation">Sujet de votre demande</label>
+						<select id="Clubnatation" name="Clubnatation" required>
+							<option value="">Choisir un sujet</option>
+							<option value="Information">Information générale</option>
+							<option value="Inscription">Inscription au club</option>
+							<option value="Tarifs">Tarifs et abonnements</option>
+							<option value="Soumission">Demande de soumission personnalisée</option>
+							<option value="Autre">Autre</option>
+						</select>
+					</p>
+					<p>Plage horaire pour vous joindre</p>
+					<p>
+						<input id="avant-midi" name="plage" type="radio" value="avant-midi" required>
+						<label for="avant-midi">Avant-midi</label>
+						<input id="apres-midi" name="plage" type="radio" value="apres-midi">
+						<label for="apres-midi">Après-midi</label>
+						<input id="soir" name="plage" type="radio" value="soir">
+						<label for="soir">Soir</label>
+					</p>
+					<button type="submit">Envoyer la demande</button>
+				</form>
+			</section>
+	
+
+		<footer id="contact" class="conteneur">
+			<h2>Nous joindre</h2>
+			<address>
+				<p>Club de natation Les Dauphins - 4580, avenue des Sports - Laval (Québec) H7T 1K2</p>
+				<p>Téléphone : 438-999-9999</p>
+			</address>
+		</footer>
+	</body>
+</html>
+
