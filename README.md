@@ -9,7 +9,6 @@ Les Dauphins est une équipe féminine de natation compétitive pour femmes 18 a
 - `equipe` (Equipe):Rencontrez notre équipe
 - `coachmaddy.html` : Page de détail du coach de natation, Maddy Jelly
 - `contact.html`: Page de contact - joindre notre équipe - nos compétitions
--
 - `img/` : images du site
 
 ## Consulter le site
